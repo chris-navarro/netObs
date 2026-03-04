@@ -1,0 +1,38 @@
+---
+
+R1:
+  hostname: "R1"
+  ip: "192.168.0.91"
+  groups:
+    - cisco_ios
+R2:
+  hostname: "R2"
+  ip: "192.168.0.92"
+  groups:
+    - cisco_ios
+R3:
+  hostname: "R3"
+  ip: "192.168.0.93"
+  groups:
+    - cisco_ios
+R4:
+  hostname: "R4"
+  ip: "192.168.0.94"
+  groups:
+    - cisco_ios
+R5:
+  hostname: "R5"
+  ip: "192.168.0.95"
+  groups:
+    - cisco_ios
+R6:
+  hostname: "R6"
+  ip: "192.168.0.96"
+  groups:
+    - cisco_ios
+R7:
+  hostname: "R7"
+  ip: "192.168.0.97"
+  groups:
+    - cisco_ios
+

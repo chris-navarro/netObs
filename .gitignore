@@ -1,0 +1,25 @@
+# virtual env
+venv/
+venv
+
+# environment files
+settings/.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# data files
+*.json
+/data/
+
+# IDE files
+device_analyzer.py
+main.py
+INTEGRATION_GUIDE.py
+
+# DOCS files
+docs/
