@@ -17,7 +17,6 @@ __pycache__/
 /data/
 
 # IDE files
-device_analyzer.py
 main.py
 INTEGRATION_GUIDE.py
 
